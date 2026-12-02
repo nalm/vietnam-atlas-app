@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-ssr
+.vercel
+*.local
+tsconfig.tsbuildinfo
+scripts/*.geojson
+scripts/*.json
